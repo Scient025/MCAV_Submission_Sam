@@ -1,0 +1,63 @@
+{
+  "features": [
+    {
+      "id": "white_lane_left",
+      "type": "white_lane",
+      "confidence": 0.7654545454545454
+    },
+    {
+      "id": "white_lane_right",
+      "type": "white_lane",
+      "confidence": 0.7809090909090909
+    },
+    {
+      "id": "orange_marking",
+      "type": "orange_marking",
+      "confidence": 0.9904912836767037
+    }
+  ],
+  "trajectories": [
+    {
+      "id": "white_center",
+      "source_features": [
+        "white_lane_left",
+        "white_lane_right"
+      ],
+      "polyline": [
+        [
+          294.5530175973835,
+          345.8549407235396
+        ],
+        [
+          249.2782923431912,
+          279.0
+        ]
+      ],
+      "confidence": 0.7654545454545454,
+      "belief": 0.5083477468281231,
+      "heading_deg": -34.106185945467686
+    },
+    {
+      "id": "orange_guided",
+      "source_features": [
+        "orange_marking"
+      ],
+      "polyline": [
+        [
+          315.5,
+          357.0
+        ],
+        [
+          319.5,
+          248.32784398944978
+        ]
+      ],
+      "confidence": 0.7403149798962818,
+      "belief": 0.4916522531718769,
+      "heading_deg": 2.107988922455075
+    }
+  ],
+  "active_trajectory_id": "white_center",
+  "active_trajectory_offset_m": 0.053335854204136154,
+  "active_trajectory_heading_deg": -34.106185945467686
+}

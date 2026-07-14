@@ -1,0 +1,6 @@
+.vscode
+.venv
+__pycache__
+improvements.md
+LANE_DETECTION_CURRENT_LOGIC.md
+LANE_DETECTION_NOTES.md
